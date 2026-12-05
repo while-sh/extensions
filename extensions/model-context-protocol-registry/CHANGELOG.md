@@ -1,5 +1,9 @@
 # Model Context Protocol Registry Changelog
 
+## [Update while.sh MCP Server] - {PR_MERGE_DATE}
+
+- Update while.sh in the official registry: the platform that puts everyone's AI to work, with access to your software, app hosting and your rules. Same hosted Streamable HTTP server at https://app.while.sh/mcp, with OAuth sign-in when a tool needs an account.
+
 ## [Add MailVeri MCP Server] - 2026-12-04
 
 - Add MailVeri to the official registry: verify email addresses before sending, with a status, a 0-100 quality score and a forwarding flag for each address, plus credit balance and bulk batch tools. 6 tools. Local stdio server `mailveri-mcp` from PyPI through `uvx`, configured with a `MAILVERI_API_KEY` environment variable.
